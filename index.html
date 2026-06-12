@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda de Hardware - Módulo 2</title>
+    <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/open-iconic/1.1.1/font/css/open-iconic-bootstrap.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">InfoHardware</a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarContenido" aria-controls="navbarContenido" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarContenido">
+                <ul class="navbar-nav mr-auto">
+                    <li class="nav-item active">
+                        <a class="nav-link" href="#">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#productos">Productos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#inventario">Inventario</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contacto">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="jumbotron jumbotron-fluid banner-principal text-white text-center d-flex align-items-center">
+        <div class="container fondo-oscurecido p-4 rounded">
+            <h1 class="display-4 font-weight-bold">Componentes de Alta Gama</h1>
+            <p class="lead">Actualizá tu setup con lo último en procesamiento, gráficos y almacenamiento.</p>
+            <a class="btn btn-primary btn-lg" href="#productos" role="button">Ver Catálogo</a>
+        </div>
+    </div>
+
+    <div class="container my-4">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="#">Inicio</a></li>
+                <li class="breadcrumb-item"><a href="#">Tienda</a></li>
+                <li class="breadcrumb-item active" aria-current="page">Hardware</li>
+            </ol>
+        </nav>
+    </div>
+
+    <div class="container my-5" id="productos">
+        <h2 class="text-center mb-4">Productos Destacados</h2>
+        <div class="row">
+            
+            <div class="col-12 col-md-4 mb-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?w=500&auto=format&fit=crop&q=60" class="card-img-top imagen-card" alt="Procesador CPU">
+                    <div class="card-body">
+                        <h5 class="card-title">Procesador i7 Última Gen</h5>
+                        <p class="card-text">Poder absoluto para desarrollo de software, virtualización y tareas de alto rendimiento.</p>
+                    </div>
+                    <div class="card-footer bg-white border-top-0">
+                        <button class="btn btn-block btn-outline-primary">Comprar Ahora</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-4 mb-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1591488320449-011701bb6704?w=500&auto=format&fit=crop&q=60" class="card-img-top imagen-card" alt="Tarjeta de Video">
+                    <div class="card-body">
+                        <h5 class="card-title">Tarjeta de Video RTX</h5>
+                        <p class="card-text">Renderizado acelerado por hardware e inteligencia artificial para entornos gráficos exigentes.</p>
+                    </div>
+                    <div class="card-footer bg-white border-top-0">
+                        <button class="btn btn-block btn-outline-primary">Comprar Ahora</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-4 mb-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1562976540-1502c2145186?w=500&auto=format&fit=crop&q=60" class="card-img-top imagen-card" alt="Memoria RAM">
+                    <div class="card-body">
+                        <h5 class="card-title">Memoria RAM 32GB DDR5</h5>
+                        <p class="card-text">Fluidez total en multitarea masiva, IDEs de programación y ejecución de servidores locales.</p>
+                    </div>
+                    <div class="card-footer bg-white border-top-0">
+                        <button class="btn btn-block btn-outline-primary">Comprar Ahora</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="container my-5" id="inventario">
+        <h2 class="text-center mb-4">Disponibilidad en Almacén</h2>
+        <div class="tabla-contenedor card p-3 shadow-sm">
+            <div class="table-responsive">
+                <table class="table table-hover table-striped text-nowrap">
+                    <thead class="thead-dark">
+                        <tr>
+                            <th>Estado</th>
+                            <th>Componente</th>
+                            <th>Categoría</th>
+                            <th>Código Interno</th>
+                            <th>Precio Unitario</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><span class="oi oi-check text-success" title="check"></span> Disponible</td>
+                            <td>Procesador i7 Última Gen</td>
+                            <td>Procesadores</td>
+                            <td>CPU-I7-10G</td>
+                            <td>$350.00</td>
+                        </tr>
+                        <tr>
+                            <td><span class="oi oi-check text-success" title="check"></span> Disponible</td>
+                            <td>Tarjeta de Video RTX</td>
+                            <td>Gráficos</td>
+                            <td>GPU-RTX-40</td>
+                            <td>$599.00</td>
+                        </tr>
+                        <tr>
+                            <td><span class="oi oi-warning text-warning" title="warning"></span> Bajo Stock</td>
+                            <td>Memoria RAM 32GB DDR5</td>
+                            <td>Memorias</td>
+                            <td>RAM-32-D5</td>
+                            <td>$120.00</td>
+                        </tr>
+                        <tr>
+                            <td><span class="oi oi-x text-danger" title="x"></span> Agotado</td>
+                            <td>Disco Estado Sólido 1TB NVMe</td>
+                            <td>Almacenamiento</td>
+                            <td>SSD-1TB-NV</td>
+                            <td>$85.00</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <div class="container my-5" id="contacto">
+        <div class="row justify-content-center">
+            <div class="col-12 col-md-8">
+                <div class="card p-4 shadow-sm">
+                    <h2 class="text-center mb-4">Soporte Técnico y Consultas</h2>
+                    <form>
+                        <div class="form-group row">
+                            <label for="nombre" class="col-sm-3 col-form-label">Nombre Completo:</label>
+                            <div class="col-sm-9">
+                                <input type="text" class="form-control" id="nombre" placeholder="Ingresá tu nombre">
+                            </div>
+                        </div>
+
+                        <div class="form-group row">
+                            <label for="email" class="col-sm-3 col-form-label">Correo Electrónico:</label>
+                            <div class="col-sm-9">
+                                <input type="email" class="form-control" id="email" placeholder="nombre@ejemplo.com" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group row">
+                            <label for="motivo" class="col-sm-3 col-form-label">Motivo del Contacto:</label>
+                            <div class="col-sm-9">
+                                <select class="form-control" id="motivo">
+                                    <option>Cotización de componentes personalizados</option>
+                                    <option>Soporte técnico de hardware adquirido</option>
+                                    <option>Suscripción a boletín de ofertas</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group row">
+                            <label for="mensaje" class="col-sm-3 col-form-label">Detalles del Mensaje:</label>
+                            <div class="col-sm-9">
+                                <textarea class="form-control" id="mensaje" rows="4" placeholder="Escribí tu consulta aquí..."></textarea>
+                            </div>
+                        </div>
+
+                        <div class="form-group row">
+                            <div class="col-sm-3"></div>
+                            <div class="col-sm-9">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="terminos">
+                                    <label class="form-check-input-label form-check-label" for="terminos">
+                                        Acepto recibir notificaciones de stock y promociones de hardware
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-group row mt-4">
+                            <div class="col-sm-3"></div>
+                            <div class="col-sm-9">
+                                <button type="submit" class="btn btn-primary px-4">Enviar Solicitud</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white pt-4 pb-2 mt-5">
+        <div class="container text-center">
+            <p>&copy; 2026 InfoHardware S.A. - Honduras - Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="node_modules/jquery/dist/jquery.slim.min.js"></script>
+    <script src="node_modules/popper.js/dist/umd/popper.min.js"></script>
+    <script src="node_modules/bootstrap/dist/js/bootstrap.min.js"></script>
+</body>
+</html>
